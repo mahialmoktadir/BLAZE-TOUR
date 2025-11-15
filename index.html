@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FF TOUR — Tournament Platform</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="/dist/output.css">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .hero-bg {
+      background-image: url('/image/bg/main-bg.png');
+      background-size: cover;
+      background-position: center;
+      
+    }
+
+    /* Slide-down animation for mobile menu */
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .slide-down {
+      animation: slideDown 0.3s ease forwards;
+    }
+  </style>
+</head>
+
+<body class="bg-black text-white font-sans overflow-x-hidden">
+
+  <!-- NAVBAR -->
+  <header
+    class="fixed top-0 left-0 w-full z-50 bg-black/80 backdrop-blur-md shadow-lg transition-all duration-500 animate__animated animate__fadeInDown">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Logo -->
+      <div class="flex items-center gap-3 animate__animated animate__fadeInLeft">
+        <img src="/image/logo.png" alt="FF Tour Logo" width="40px" class="animate-pulse">
+      </div>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex items-center gap-8 text-sm opacity-90 animate__animated animate__fadeInDown">
+        <a href="#" class="hover:text-red-500 transition-all duration-300">Home</a>
+        <a href="#tournaments" class="hover:text-red-500 transition-all duration-300">Tournaments</a>
+        <a href="#about-us" class="hover:text-red-500 transition-all duration-300">About us</a>
+      </nav>
+
+      <!-- Desktop Buttons -->
+      <div class="hidden md:flex gap-3 animate__animated animate__fadeInRight">
+        <button
+          class="px-4 py-2 rounded-full bg-red-600 text-white font-semibold hover:bg-purple-600 transition-all duration-300 shadow-md hover:scale-105">Register</button>
+        <button
+          class="px-4 py-2 rounded-full border border-gray-700 hover:bg-gray-800 transition-all duration-300">Login</button>
+      </div>
+
+      <!-- Mobile Toggle Button -->
+      <div class="md:hidden animate__animated animate__fadeInRight">
+        <button id="menu-btn" class="text-2xl focus:outline-none transition-transform duration-300">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <nav id="mobile-menu"
+      class="hidden flex flex-col items-center gap-5 bg-black/95 border-t border-gray-800 text-sm py-4 space-y-4 slide-down">
+      <a href="#" class="hover:text-red-500 transition-all duration-300">Home</a>
+      <a href="#tournaments" class="hover:text-red-500 transition-all duration-300">Tournaments</a>
+      <a href="#about-us" class="hover:text-red-500 transition-all duration-300">About us</a>
+      <button
+        class="px-4 py-2 rounded-full bg-red-600 text-white font-semibold hover:bg-purple-600 transition-all duration-300 shadow-md">Register</button>
+      <button
+        class="px-4 py-2 rounded-full border border-gray-700 hover:bg-gray-800 transition-all duration-300">Login</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-bg relative overflow-hidden w-[90%] mt-[90px]">
+    <div
+      class="max-w-7xl mx-auto px-6 py-24 grid grid-cols-1 md:grid-cols-2 gap-8 items-center animate__animated animate__fadeInUp">
+      <div class="space-y-6">
+        <h1 class="text-3xl md:text-4xl font-extrabold leading-tight animate__animated animate__fadeInLeft">
+          চ্যাম্পিয়ন <span class="text-red-600">জন্মায় না</span><br> তৈরি হয় প্রতিদিনের লড়াইয়ে
+        </h1>
+        <p class="text-gray-300 max-w-xl animate__animated animate__fadeInRight">
+          তুমি যদি নিজের স্কিল প্রমাণ করতে চাও, এটাই তোমার মঞ্চ। জিতবে সে-ই, যে ভয় পায় না হেরে যেতে!
+        </p>
+        <div class="flex gap-4 animate__animated animate__zoomIn">
+          <button
+            class="px-6 py-3 rounded-full bg-red-600 text-white font-semibold shadow-lg hover:bg-purple-700 transition hover:scale-105 duration-300">Go
+            tournaments</button>
+          <button
+            class="px-6 py-3 rounded-full border border-gray-600 hover:bg-gray-800 transition-all duration-300">Join
+            Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOURNAMENTS -->
+  <section id="tournaments" class="max-w-7xl mx-auto px-6 py-16 animate__animated animate__fadeInUp">
+    <h3 class="text-2xl font-bold text-center mb-6 animate__animated animate__fadeInDown">All tournaments</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6">
+      <article
+        class="bg-[#1a1a1a] rounded-2xl p-4 shadow-lg hover:scale-105 transition-transform duration-300 animate__animated animate__zoomIn">
+        <img src="/image/bg/free-bg.png" class="w-full h-40 rounded-xl object-cover mb-3" />
+        <h4 class="font-semibold text-lg mb-2">FREE TOURNAMENT MATCH</h4>
+        <div class="flex justify-between items-center">
+          <span class=" font-bold">1 Match Available</span>
+          <button class="px-14 py-2 rounded-full bg-red-600 text-white hover:bg-purple-700 transition">Play</button>
+        </div>
+      </article>
+      <article
+        class="bg-[#1a1a1a] rounded-2xl p-4 shadow-lg hover:scale-105 transition-transform duration-300 animate__animated animate__zoomIn">
+        <img src="/image/bg/classic-bg.png" class="w-full h-40 rounded-xl object-cover mb-3" />
+        <h4 class="font-semibold text-lg mb-2">FREE TOURNAMENT MATCH</h4>
+        <div class="flex justify-between items-center">
+          <span class=" font-bold">1 Match Available</span>
+          <button class="px-14 py-2 rounded-full bg-red-600 text-white hover:bg-purple-700 transition">Play</button>
+        </div>
+      </article>
+      <article
+        class="bg-[#1a1a1a] rounded-2xl p-4 shadow-lg hover:scale-105 transition-transform duration-300 animate__animated animate__zoomIn">
+        <img src="/image/bg/clash-bg.png" class="w-full h-40 rounded-xl object-cover mb-3" />
+        <h4 class="font-semibold text-lg mb-2">FREE TOURNAMENT MATCH</h4>
+        <div class="flex justify-between items-center">
+          <span class=" font-bold">1 Match Available</span>
+          <button class="px-14 py-2 rounded-full bg-red-600 text-white hover:bg-purple-700 transition">Play</button>
+        </div>
+      </article>
+      <article
+        class="bg-[#1a1a1a] rounded-2xl p-4 shadow-lg hover:scale-105 transition-transform duration-300 animate__animated animate__zoomIn">
+        <img src="/image/bg/lone-bg.png" class="w-full h-40 rounded-xl object-cover mb-3" />
+        <h4 class="font-semibold text-lg mb-2">FREE TOURNAMENT MATCH</h4>
+        <div class="flex justify-between items-center">
+          <span class=" font-bold">1 Match Available</span>
+          <button class="px-14 py-2 rounded-full bg-red-600 text-white hover:bg-purple-700 transition">Play</button>
+        </div>
+      </article>
+    
+    </div>
+  </section>
+<!-- TOURNAMENT HIGHLIGHTS -->
+  <section class="container mx-auto px-4 py-20 animate__animated animate__fadeInUp" id="tournaments">
+    <h2 class="text-4xl font-bold text-center mb-12">
+      Tournament <span class="text-gradient">Highlights</span>
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="bg-gray-900/70 rounded-lg overflow-hidden card-hover-glow" data-aos="fade-up">
+        <div class="relative">
+          <img src="https://placehold.co/600x400/1a1a1a/FF0033?text=Live+Match" class="w-full h-48 object-cover" />
+          <span
+            class="absolute top-4 left-4 bg-red-600 text-white px-3 py-1 rounded-md text-sm font-bold animate-pulse">LIVE</span>
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-2">Team Alpha vs. Team Omega</h3>
+          <p class="text-gray-400 mb-4">Grand Finals - Match 3/5</p>
+          <a href="#" class="text-red-500 font-semibold hover:underline">Watch Stream →</a>
+        </div>
+      </div>
+
+      <div class="bg-gray-900/70 rounded-lg overflow-hidden card-hover-glow" data-aos="fade-up">
+        <img src="https://placehold.co/600x400/1a1a1a/8A2BE2?text=Upcoming" class="w-full h-48 object-cover" />
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-2">Winter Championship</h3>
+          <p class="text-gray-400 mb-4">Prize Pool: ৳50,000 BDT</p>
+          <a href="#" class="text-purple-400 font-semibold hover:underline">View Details →</a>
+        </div>
+      </div>
+
+      <div class="bg-gray-900/70 rounded-lg overflow-hidden card-hover-glow" data-aos="fade-up">
+        <img src="https://placehold.co/600x400/1a1a1a/ffffff?text=Winners" class="w-full h-48 object-cover" />
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-2">Summer Slam Winners</h3>
+          <p class="text-gray-400 mb-4">Congratulations to 'BD Kings'!</p>
+          <a href="#" class="text-gray-400 font-semibold hover:underline">See Full Results →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US -->
+  <section id="about-us"
+    class="relative bg-gradient-to-r from-[#1a0b2e] via-[#2b0b3a] to-[#1a0b2e] py-16 overflow-hidden animate__animated animate__fadeInUp">
+    <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/dark-mosaic.png')]"></div>
+
+    <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+      <h2
+        class="text-3xl md:text-4xl font-extrabold mb-6 bg-gradient-to-r from-red-500 via-pink-500 to-purple-500 text-transparent bg-clip-text animate-pulse">
+        আপনি একজন Esports প্লেয়ার?
+      </h2>
+
+      <p class="text-gray-300 text-lg leading-relaxed mb-8">
+        🎮 গেম খেলে আপনি প্রতিদিন জিতে নিতে পারেন <span class="text-red-400 font-semibold">৳১০০০-২০০০</span> পর্যন্ত
+        রিওয়ার্ড!
+        আমাদের ম্যাচগুলো <span class="text-purple-400 font-medium">Facebook Page</span> এ লাইভ করা হয় এবং যেকোন সমস্যায়
+        আমাদের <span class="text-blue-400 font-medium">Telegram</span> এ মেসেজ করুন ❤️
+      </p>
+
+      <div class="flex justify-center gap-6 mt-6 animate__animated animate__fadeInUp">
+        <a href="#" class="hover:scale-110 transition transform"><img src="/image/facebook.png" alt="Facebook"
+            class="w-10 h-10 rounded-full shadow-lg hover:shadow-red-500/40"></a>
+        <a href="#" class="hover:scale-110 transition transform"><img src="/image/youtube.png" alt="YouTube"
+            class="w-10 h-10 rounded-full shadow-lg hover:shadow-red-500/40"></a>
+        <a href="#" class="hover:scale-110 transition transform"><img src="/image/discord.png" alt="Discord"
+            class="w-10 h-10 rounded-full shadow-lg hover:shadow-red-500/40"></a>
+        <a href="#" class="hover:scale-110 transition transform"><img src="/image/telegram.png" alt="Telegram"
+            class="w-10 h-10 rounded-full shadow-lg hover:shadow-red-500/40"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-16 bg-black mt-16 border-t border-gray-800 animate__animated animate__fadeInUp">
+    <div class="container mx-auto px-4">
+      <div class="grid md:grid-cols-3 gap-8">
+        <div>
+          <img src="/image/logo.png" alt="" width="40px">
+          <p class="text-gray-400 max-w-xs mb-4">
+            The ultimate platform for competitive FreeFire tournaments.
+          </p>
+          <div class="flex space-x-4">
+            <a href="#" class="text-gray-400 hover:text-red-500"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="text-gray-400 hover:text-red-500"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="text-gray-400 hover:text-red-500"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xl font-bold text-white mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-gray-400 hover:text-red-500 transition-colors">Home</a></li>
+            <li><a href="#tournaments" class="text-gray-400 hover:text-red-500 transition-colors">All Tournaments</a>
+            </li>
+            <li><a href="#about-us" class="text-gray-400 hover:text-red-500 transition-colors">About Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xl font-bold text-white mb-4">Legal</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-gray-400 hover:text-red-500 transition-colors">Privacy Policy</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-red-500 transition-colors">Terms of Service</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-red-500 transition-colors">Rules & Regulations</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-8 border-t border-gray-800 text-center">
+        <p class="text-gray-400">
+          &copy; 2025 FF Tour. All rights reserved. Not affiliated with Garena.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    let menuOpen = false;
+
+    menuBtn.addEventListener('click', () => {
+      menuOpen = !menuOpen;
+      mobileMenu.classList.toggle('hidden');
+      if (!mobileMenu.classList.contains('hidden')) {
+        mobileMenu.classList.add('slide-down');
+      }
+      menuBtn.innerHTML = menuOpen
+        ? '<i class="fas fa-times animate__animated animate__rotateIn"></i>'
+        : '<i class="fas fa-bars animate__animated animate__rotateIn"></i>';
+    });
+
+    window.addEventListener('scroll', () => {
+      const header = document.querySelector('header');
+      if (window.scrollY > 20) {
+        header.classList.add('bg-black/90', 'shadow-xl');
+      } else {
+        header.classList.remove('bg-black/90', 'shadow-xl');
+      }
+    });
+  </script>
+
+</body>
+
+</html>
